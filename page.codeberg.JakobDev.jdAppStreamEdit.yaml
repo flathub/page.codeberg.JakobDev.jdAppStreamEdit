@@ -54,8 +54,8 @@ modules:
     buildsystem: meson
     sources:
       - type: archive
-        url: https://mirrors.edge.kernel.org/pub/software/scm/git/git-2.56.1.tar.xz
-        sha256: f0b0bf89264b9bd2e1c640363e7529643989da76281600473c50745cd34a607f
+        url: https://mirrors.edge.kernel.org/pub/software/scm/git/git-2.98.0.tar.xz
+        sha256: e47d8a27b093a7f1c3bb7dd0b11af9a9f187b14b62349033f45e7e3c7ad15725
         x-checker-data:
           type: anitya
           project-id: 5350
@@ -110,8 +110,8 @@ modules:
       - -Dman=false
     sources:
       - type: archive
-        url: https://github.com/ximion/appstream/archive/refs/tags/v1.2.3.tar.gz
-        sha256: 12f01e127081c485a3e3056b6d30f54d003101689ff815adac6f1ef2b19af6ab
+        url: https://github.com/ximion/appstream/archive/refs/tags/v1.2.4.tar.gz
+        sha256: c29d7f1985082ce1726b6b52e57197e49a4b194dff6afe54e191596d3ed66442
         x-checker-data:
           type: anitya
           project-id: 10385
